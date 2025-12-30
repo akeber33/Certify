@@ -1,0 +1,22 @@
+.custom-button {
+    height: 40px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    gap: 8px;
+    color: #ffff;
+    background-color:#711C09;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+    display: flex;
+    alighn-items: center;
+}
+
+.custom-button:hover {
+    opacity: 90%;
+}
+
+.custom-button i {
+    font-size: 20px;
+}

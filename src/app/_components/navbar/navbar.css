@@ -1,0 +1,24 @@
+.navbar {
+    background-color: #F7C1A1;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #F6C1A2;
+}
+
+.navbar-logo img {
+    height: 40px;
+}
+
+.nav-link {
+   color: #601C06; 
+}
+.active {
+    color: #AD330B;
+}
+
+.nav-link.active {
+    color: #AD330B;
+}
+.ph-circles-three-plus {
+    color:#601C06
+}
+
